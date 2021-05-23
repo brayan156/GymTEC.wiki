@@ -15,6 +15,8 @@
 | | | | | |
 | | | | | |
 | | | | | |
+| | | | | |
+
 ## Etapa final
 
 |Miembro|Tarea|Estimado|Fecha inicio| Fecha final
