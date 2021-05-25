@@ -1,4 +1,5 @@
-## Bitácora
+## Gronograma
+
 | Miembro | Tarea | Estimado | Fecha inicio| Fecha final
 |--|--|--|--|--|
 |Tomás Diseñar logo|1h | | 
